@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Book a Cleaning — You're the Boss Cleaning Services LLC · Lakeland &amp; Sarasota, FL</title>
+    <meta name="description" content="Book a cleaning with You're the Boss Cleaning Services LLC — pick your service, preferred date, and time, and Jessica will confirm your booking. Serving Lakeland, Sarasota, and nearby communities. Free oven or fridge cleaning with your first scheduled cleaning." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="You're the Boss Cleaning Services — home">
+          <span class="mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2.5 18.5h19l-1.6-9.2-4.9 3.9L12 5.4l-3 7.8-4.9-3.9-1.6 9.2Zm-.5 2h20V22H2v-1.5Z"/><circle cx="4.6" cy="7.4" r="1.5"/><circle cx="12" cy="4" r="1.6"/><circle cx="19.4" cy="7.4" r="1.5"/></svg>
+          </span>
+          <span>
+            <span class="name">You're the Boss</span><br />
+            <span class="sub">Cleaning Services LLC</span>
+          </span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <details class="menu">
+            <summary class="menu-btn">Menu <span class="caret" aria-hidden="true">▾</span></summary>
+            <div class="menu-list">
+              <a href="index.html">Home</a>
+              <a href="services.html">Services</a>
+              <a href="about.html">About</a>
+              <a href="book.html" aria-current="page">Book a Cleaning <span class="here">You are here</span></a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </details>
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="book.html" aria-current="page">Book</a>
+          <a href="contact.html">Contact</a>
+          <a class="btn small" href="book.html" aria-current="page">Book a Cleaning</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="pageband">
+        <div class="wrap">
+          <div class="kick">Book a cleaning</div>
+          <h1>Pick your day — we'll handle the rest</h1>
+          <p>Tell us what you need and when works for you. Jessica will confirm your time shortly — and your first scheduled cleaning includes a free oven or fridge cleaning, on the house.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="wrap">
+          <div class="book-card wide">
+            <h2 style="font-size: 30px; font-weight: 600;">Request your booking</h2>
+            <p>Fill this out and we'll get back to you to confirm. No payment due today — quotes are always free.</p>
+
+            <div class="form-success" id="form-success" hidden>
+              Thanks — Jessica will confirm your time shortly. Keep an eye on your phone and email!
+            </div>
+
+            <form class="book-form" id="book-form" action="https://formsubmit.co/yourethebosscleaningservices@gmail.com" method="POST">
+              <input type="hidden" name="_subject" value="New booking request — You're the Boss Cleaning" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="text" name="_honey" style="display: none;" tabindex="-1" autocomplete="off" />
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="f-name">Your name</label>
+                  <input id="f-name" name="Name" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="f-phone">Phone</label>
+                  <input id="f-phone" name="Phone" type="tel" autocomplete="tel" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="Email" type="email" autocomplete="email" required />
+              </div>
+
+              <div class="field">
+                <label for="f-service">What do you need?</label>
+                <select id="f-service" name="Service" required>
+                  <option value="" disabled selected>Choose a service…</option>
+                  <option>Real Estate &amp; Property Readiness</option>
+                  <option>Compassionate Downsizing &amp; 55+ Transition Support</option>
+                  <option>Residential Home Care</option>
+                  <option>Commercial &amp; Office Cleaning</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="f-date">Preferred date</label>
+                  <input id="f-date" name="Preferred date" type="date" required />
+                </div>
+                <div class="field">
+                  <label for="f-time">Preferred time</label>
+                  <select id="f-time" name="Preferred time" required>
+                    <option value="" disabled selected>Choose a time…</option>
+                    <option>Morning (8–11)</option>
+                    <option>Midday (11–2)</option>
+                    <option>Afternoon (2–5)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="f-address">Property address / city</label>
+                <input id="f-address" name="Property address" type="text" autocomplete="street-address" placeholder="Street address and city" />
+              </div>
+
+              <div class="field">
+                <label for="f-notes">Anything we should know? <span class="opt">(optional)</span></label>
+                <textarea id="f-notes" name="Notes" rows="4" placeholder="Home size, pets, priorities, access notes…"></textarea>
+              </div>
+
+              <button class="btn gold big" type="submit">Request my booking</button>
+              <p class="form-note">Prefer to talk? Call or text <a href="tel:+18635293324">(863) 529-3324</a>.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" style="padding-top: 0;">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="kick">What happens next</div>
+            <h2>Booked in three steps</h2>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">STEP 01</div>
+              <h3>Send your request</h3>
+              <p>Pick your service, your preferred date, and a time window that fits your day.</p>
+            </div>
+            <div class="step">
+              <div class="num">STEP 02</div>
+              <h3>Jessica confirms</h3>
+              <p>Jessica personally confirms your time and your free quote — no call centers, no runaround.</p>
+            </div>
+            <div class="step">
+              <div class="num">STEP 03</div>
+              <h3>Stay the boss</h3>
+              <p>We show up and handle the mess — and your first cleaning comes with a free oven or fridge cleaning.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <span class="f-brand">You're the Boss Cleaning Services LLC</span>
+        <span class="f-meta">Lakeland &amp; Sarasota, FL · <a href="tel:+18635293324">(863) 529-3324</a> · <a href="mailto:yourethebosscleaningservices@gmail.com">yourethebosscleaningservices@gmail.com</a> · <a href="https://www.instagram.com/jloloca/" target="_blank" rel="noopener">Instagram</a></span>
+        <span class="f-meta">Demo website concept built by J&amp;O Studio</span>
+      </div>
+    </footer>
+
+    <div class="bookbar">
+      <a class="btn" href="tel:+18635293324">Call or text (863) 529-3324</a>
+    </div>
+
+    <script>
+      (function () {
+        var form = document.getElementById('book-form');
+        var success = document.getElementById('form-success');
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          fetch('https://formsubmit.co/ajax/yourethebosscleaningservices@gmail.com', {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { 'Accept': 'application/json' }
+          }).then(function (r) {
+            if (!r.ok) { throw new Error('send failed'); }
+            form.reset();
+            success.hidden = false;
+            success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }).catch(function () {
+            form.submit();
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

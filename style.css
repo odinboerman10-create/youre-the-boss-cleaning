@@ -325,4 +325,49 @@ footer.site a { font-weight: 600; }
 .bookbar .btn { width: 100%; box-shadow: 0 12px 30px rgba(0,0,0,0.35); font-size: 17px; min-height: 54px; }
 @media (max-width: 860px) { .bookbar { display: block; } body { padding-bottom: 84px; } }
 
+/* Four-category services preview (home) */
+@media (min-width: 901px) { .services.four { grid-template-columns: repeat(2, 1fr); } }
+
+/* Hero tagline */
+.hero .tagline {
+  margin: 0 0 16px; font-size: 14.5px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-bright);
+}
+
+/* Service-row subtitle */
+.svc-row h3 .sub {
+  display: block; margin-top: 5px;
+  font-family: "Archivo", sans-serif; font-size: 15.5px; font-weight: 700;
+  letter-spacing: 0.03em; text-transform: none; color: var(--blue);
+}
+
+/* Booking form */
+.book-card.wide { max-width: 720px; text-align: left; }
+.book-form { display: grid; gap: 16px; margin-top: 8px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 700; font-size: 14.5px; }
+.field label .opt { font-weight: 500; color: var(--ink-soft); }
+.field input, .field select, .field textarea {
+  font: inherit; font-size: 16px; width: 100%;
+  padding: 12px 14px; min-height: 48px;
+  border: 1.5px solid var(--line); border-radius: 6px;
+  background: var(--bg); color: var(--ink);
+}
+.field textarea { min-height: 96px; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: 2px solid var(--blue); outline-offset: 1px; border-color: var(--blue);
+}
+.book-form .btn { justify-self: stretch; }
+.form-note { text-align: center; color: var(--ink-soft); font-size: 15px; margin: 2px 0 0; }
+.form-note a { font-weight: 700; color: var(--blue); text-decoration: none; }
+.form-note a:hover { text-decoration: underline; }
+.form-success {
+  border: 1.5px solid var(--gold); border-radius: 8px;
+  background: color-mix(in srgb, var(--gold-bright) 16%, var(--bg-raise));
+  padding: 16px 18px; font-weight: 600; text-align: center;
+}
+.form-success[hidden] { display: none; }
+
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
